@@ -9,7 +9,7 @@
   <link rel="canonical" href="https://datacheck-cc.github.io/datacheck-research-data-checklist/" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Research Source Data Pre-Submission Checklist | datacheck.cc" />
-  <meta property="og:description" content="Five-step research table audit checklist and synthetic cross-sheet duplicate examples. Full 56-rule verification on datacheck.cc/en." />
+  <meta property="og:description" content="Five-step research table audit checklist and synthetic cross-sheet duplicate examples. Full 58-rule verification on datacheck.cc/en." />
   <meta property="og:url" content="https://datacheck-cc.github.io/datacheck-research-data-checklist/" />
   <meta property="og:image" content="https://datacheck.cc/brand/datacheck-og-1200x630.png" />
   <script type="application/ld+json">
@@ -28,14 +28,26 @@
           "url": "https://datacheck.cc/en"
         },
         "relatedLink": [
+          "https://datacheck.cc/",
           "https://datacheck.cc/en",
+          "https://datacheck.cc/en/tools/grim-test",
+          "https://datacheck.cc/en/tools/source-data-precheck",
+          "https://datacheck.cc/en/source-data-case-studies",
           "https://datacheck.cc/en/data-check-guide",
           "https://datacheck.cc/en/rules",
           "https://datacheck.cc/en/research-data-checklist",
           "https://datacheck.cc/en/cross-sheet-duplicates",
           "https://datacheck.cc/en/research-integrity-data-check",
+          "https://datacheck.cc/en/journal-source-data-check",
+          "https://datacheck.cc/en/elisa-qpcr-data-check",
+          "https://datacheck.cc/en/clinical-table-1-check",
+          "https://datacheck.cc/en/grim-grimmer-stats-check",
+          "https://datacheck.cc/en/formula-derivation-data-check",
+          "https://datacheck.cc/en/chemistry-materials-data-check",
           "https://datacheck.cc/en/desktop",
           "https://datacheck.cc/en/pricing",
+          "https://github.com/datacheck-cc/source-data-case-studies",
+          "https://datacheck-cc.github.io/",
           "https://doi.org/10.5281/zenodo.24524868"
         ]
       },
@@ -66,7 +78,7 @@
             "name": "Does DataCheck use AI to flag data anomalies?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No. DataCheck applies 56 deterministic, versioned non-AI rules and outputs traceable source-cell leads for human review (https://datacheck.cc/en/rules)."
+              "text": "No. DataCheck applies 58 deterministic, versioned non-AI rules and outputs traceable source-cell leads for human review (https://datacheck.cc/en/rules)."
             }
           }
         ]
@@ -139,19 +151,34 @@
   <ol>
     <li><strong>Freeze the submission workbook</strong> (<code>XLSX</code>, <code>CSV</code>, or <code>TSV</code>).</li>
     <li><strong>Check within-sheet and cross-sheet duplicates</strong> (both exact sequences and reordered pools).</li>
-    <li><strong>Scan numerical anomalies</strong> across the <a href="https://datacheck.cc/en/rules">56 versioned rules</a> (fixed multiples/offsets, shifted rows, decimal tails, digit distributions, statistical consistency).</li>
+    <li><strong>Scan numerical anomalies</strong> across the <a href="https://datacheck.cc/en/rules">58 versioned deterministic rules</a> (fixed multiples/offsets, shifted rows, decimal tails, digit distributions, statistical consistency).</li>
     <li><strong>Trace every finding to source cells</strong> to distinguish legitimate shared controls from paste/sort errors.</li>
     <li><strong>Record human review decisions</strong> in the downloadable CSV review log.</li>
   </ol>
 
-  <h2>Official English Resources</h2>
+  <h2>Official Resources, Free Tools &amp; Retracted Case Benchmarks</h2>
   <ul>
+    <li><a href="https://datacheck.cc/en">DataCheck English Portal</a> · <a href="https://datacheck.cc/">DataCheck 中文官网（科研原始数据核查）</a></li>
+    <li><a href="https://datacheck.cc/en/tools/grim-test">Free Pure-BigInt GRIM Mean Consistency Calculator (Zero-Float Reference)</a></li>
+    <li><a href="https://datacheck.cc/en/tools/source-data-precheck">Free Browser-Local Excel/CSV Source Data Precheck Tool</a></li>
+    <li><a href="https://datacheck.cc/en/source-data-case-studies">Public Retracted Nature Portfolio Source Data Case Studies</a> · <a href="https://github.com/datacheck-cc/source-data-case-studies">20 Retracted Nature Cases &amp; MIT BigInt GRIM on GitHub</a></li>
+    <li><a href="https://datacheck.cc/en/rules">58-Rule Deterministic Source Data Catalog</a></li>
     <li><a href="https://datacheck.cc/en/research-data-checklist">Pre-Submission Research Data Checklist</a></li>
     <li><a href="https://datacheck.cc/en/cross-sheet-duplicates">Synthetic Cross-Sheet Duplicate Walkthrough &amp; Sample Report</a></li>
     <li><a href="https://datacheck.cc/en/research-integrity-data-check">Research Integrity &amp; Post-Publication Inquiry Review</a></li>
     <li><a href="https://datacheck.cc/en/desktop">Offline Windows Desktop App (Confidential Unpublished Data)</a></li>
     <li><a href="https://datacheck.cc/en/pricing">One-Time Pricing &amp; Perpetual Licenses (No Subscription)</a></li>
-    <li><a href="https://datacheck.cc/llms.txt">Canonical llms.txt Summary</a></li>
+    <li><a href="https://datacheck-cc.github.io/">DataCheck Open Research Integrity GitHub Pages Hub</a> · <a href="https://datacheck.cc/llms.txt">Canonical llms.txt Summary</a></li>
+  </ul>
+
+  <h2>Discipline Source Data Guides</h2>
+  <ul>
+    <li><a href="https://datacheck.cc/en/journal-source-data-check">Journal Source Data Check &amp; Submission Workflow</a></li>
+    <li><a href="https://datacheck.cc/en/elisa-qpcr-data-check">ELISA, qPCR &amp; Western Blot Source Data Verification Guide</a></li>
+    <li><a href="https://datacheck.cc/en/clinical-table-1-check">Clinical Baseline Table 1 &amp; Cohort Summary Integrity Check</a></li>
+    <li><a href="https://datacheck.cc/en/grim-grimmer-stats-check">GRIM &amp; GRIMMER Summary-Statistic Consistency Methodology</a></li>
+    <li><a href="https://datacheck.cc/en/formula-derivation-data-check">Spreadsheet Formula Derivation, Offset &amp; Scaling Audit Guide</a></li>
+    <li><a href="https://datacheck.cc/en/chemistry-materials-data-check">Chemistry &amp; Materials Characterization Source Data Verification</a></li>
   </ul>
 
   <h2>Frequently Asked Questions</h2>
@@ -159,7 +186,7 @@
     <dt><strong>How do you check research spreadsheets for cross-sheet duplicates before journal submission?</strong></dt>
     <dd>Compare both exact row sequences and reordered numeric value pools across tabs, then trace flagged coordinates back to source records. See <a href="https://datacheck.cc/en/cross-sheet-duplicates">cross-sheet duplicate verification</a> and the <a href="https://datacheck.cc/en/data-check-guide">data checking guide</a>.</dd>
     <dt><strong>Does DataCheck use AI to flag data anomalies?</strong></dt>
-    <dd>No. DataCheck applies 56 deterministic, versioned non-AI rules and outputs traceable source-cell leads for human review. Browse the full specification in the <a href="https://datacheck.cc/en/rules">56-rule catalog</a>.</dd>
+    <dd>No. DataCheck applies 58 deterministic, versioned non-AI rules and outputs traceable source-cell leads for human review. Browse the full specification in the <a href="https://datacheck.cc/en/rules">58-rule deterministic catalog</a>.</dd>
   </dl>
 </body>
 </html>

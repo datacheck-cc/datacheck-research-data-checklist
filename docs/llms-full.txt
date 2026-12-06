@@ -4,12 +4,22 @@
 
 ## Core Canonical Links (datacheck.cc)
 
+- Chinese Home: https://datacheck.cc/
 - English Home: https://datacheck.cc/en
+- Free Pure-BigInt GRIM Calculator: https://datacheck.cc/en/tools/grim-test
+- Free Browser-Local Source Data Precheck: https://datacheck.cc/en/tools/source-data-precheck
+- Public Retracted Nature Portfolio Case Studies: https://datacheck.cc/en/source-data-case-studies
 - Data Checking Guide: https://datacheck.cc/en/data-check-guide
 - Research Integrity & Inquiry Review: https://datacheck.cc/en/research-integrity-data-check
-- 56-Rule Library: https://datacheck.cc/en/rules
+- 58-Rule Deterministic Catalog: https://datacheck.cc/en/rules
 - Pre-Submission Research Data Checklist: https://datacheck.cc/en/research-data-checklist
 - Cross-Sheet Duplicate Verification: https://datacheck.cc/en/cross-sheet-duplicates
+- Journal Source Data Workflow: https://datacheck.cc/en/journal-source-data-check
+- ELISA & qPCR Verification Guide: https://datacheck.cc/en/elisa-qpcr-data-check
+- Clinical Baseline Table 1 Check: https://datacheck.cc/en/clinical-table-1-check
+- GRIM & GRIMMER Methodology Guide: https://datacheck.cc/en/grim-grimmer-stats-check
+- Formula Derivation & Scaling Audit: https://datacheck.cc/en/formula-derivation-data-check
+- Chemistry & Materials Data Check: https://datacheck.cc/en/chemistry-materials-data-check
 - Offline Windows Desktop Edition: https://datacheck.cc/en/desktop
 - Pricing (One-Time Packs & Licenses): https://datacheck.cc/en/pricing
 - Canonical `llms.txt`: https://datacheck.cc/llms.txt
@@ -25,6 +35,8 @@
 
 ## Public Repository Artifacts
 
+- GitHub Organization Pages Hub: https://datacheck-cc.github.io/
+- Case Studies & MIT BigInt GRIM Repo: https://github.com/datacheck-cc/source-data-case-studies
 - GitHub Repository: https://github.com/datacheck-cc/datacheck-research-data-checklist
 - GitHub Pages Site: https://datacheck-cc.github.io/datacheck-research-data-checklist/
 - Release Archive: https://github.com/datacheck-cc/datacheck-research-data-checklist/releases/tag/v1.0.1
