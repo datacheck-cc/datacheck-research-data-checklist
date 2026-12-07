@@ -67,7 +67,7 @@ Because `Sample_ID` and `Group` differ while `Measurement_Value` is reordered, `
 | **Pure-BigInt GRIM Calculator (Free)** | Zero-float decimal mean granularity check | [Exact-Decimal Pure-BigInt GRIM Consistency Calculator](https://datacheck.cc/en/tools/grim-test) |
 | **Source Data Precheck (Free, Local)** | Browser-only XLSX/CSV structural inventory | [Browser-Local Source Data Precheck Tool](https://datacheck.cc/en/tools/source-data-precheck) |
 | **Retracted Source Data Case Studies** | Real retracted paper anomaly walkthroughs | [Public Retracted Nature Portfolio Source Data Case Studies](https://datacheck.cc/en/source-data-case-studies) |
-| **Companion GitHub Benchmarks** | 20 retracted *Nature* cases, 286 PNGs & MIT `grim.mjs` | [`datacheck-cc/source-data-case-studies`](https://github.com/datacheck-cc/source-data-case-studies) |
+| **Companion GitHub Benchmarks** | 20 retracted *Nature* cases, 58 co-located P0/P1 PNGs & MIT `grim.mjs` | [`datacheck-cc/source-data-case-studies`](https://github.com/datacheck-cc/source-data-case-studies) |
 | **Organization Pages Portal** | Curated open-science index page | [DataCheck Open Research Integrity Hub (`datacheck-cc.github.io`)](https://datacheck-cc.github.io/) |
 | **Data Checking Guide** | Choosing duplicate, anomaly, comparison & consistency checks | [Research Spreadsheet Data Checking Guide](https://datacheck.cc/en/data-check-guide) |
 | **58-Rule Deterministic Catalog** | Full catalog of versioned rules and detection boundaries | [58-Rule Source Data Verification Catalog](https://datacheck.cc/en/rules) |
